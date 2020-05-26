@@ -23,3 +23,26 @@ To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 
 ### Resetting the Flight Stage
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active.
+
+### Stages of Flight (v1.0.0r10)
+This is a list of flight stages that may appear on your Discord Presence (Skip from = stage can be accessed without passing through in-between stages):
+**Resetting Flight** - Resetting your flight
+**Reviewing Charts (Not in Sim)** - You are not connected to the simulator
+**Boarding** - Aircraft hasn't moved since the last flight reset
+**Pushback** - Aircraft is moving backward more than 1 knot
+**Taxi to Runway** - Forward speed greater than 2 knots (Skip from *Boarding*)
+**Taxi back to Runway** - *Rejected Takeoff* initiated and ground speed drops below 35 knots
+**Takeoff** - Indicated speed greater than 50 knots (Skip from *Boarding*)
+**Rejected Takeoff** - *Takeoff* stage initiated but indicated speed drops below 45 knots
+**Climbout** - Altitude greater than 20ft AGL
+**Climb** - Altitude greater than 750ft AGL **or** indicated altitude greater than 250ft below cruise altitude
+**Cruise** - Indicated altitude greater than 1000ft below cruise altitude **or** altitude less than or equal to 500ft AGL and indicated altitude greater than 250ft below cruise altitude **or** distance left to destination less than 5nmi
+**Descent** - Indicated altitude less than 1000ft below cruise altitude **or** altitude less than or equal to 500ft AGL and indicated altitude less than 250ft below cruise altitude **or** distance left to destination less than 5nmi
+**Approach** - Distance left to destination less than 20 nmi
+**Final** - Distance left to destination less than 10 nmi
+**Short Final** - Distance left to destination less than 5 nmi
+**Touchdown** - Plane touched the ground (Skip from *Going Around*)
+**Going Around** - Aircraft flying away from airport for more than 5 seconds on *Final* or *Short Final* and distance left to airport less than 3nmi **or** aircraft touched the ground but stayed in the air for more than 7 seconds
+**Exiting Runway** - Aircraft on ground for more than 7 seconds
+**Taxi to Stand** - Ground speed less than 25 knots
+**Disembarking** - Parking brake set
