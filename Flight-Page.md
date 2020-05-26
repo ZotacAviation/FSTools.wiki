@@ -25,7 +25,7 @@ To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active.
 
 ### Stages of Flight (v1.0.0r10)
-###### This is a list of flight stages that may appear on your Discord Presence (Skip from = stage can be accessed without passing through in-between stages):
+This is a list of flight stages that may appear on your Discord Presence (Skip from = stage can be accessed without passing through in-between stages):
 ###### **Resetting Flight** - Resetting your flight
 ###### **Reviewing Charts (Not in Sim)** - You are not connected to the simulator
 ###### **Boarding** - Aircraft hasn't moved since the last flight reset
