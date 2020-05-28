@@ -25,4 +25,4 @@ To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active.
 
 ### Skipping the Active Flight Stage
-Double click the green text displaying the active flight stage to skip to the next average flight stage. This shall be used only when your flight stage is stuck, as the flight stages are automatic.
+Double click the green text displaying the active flight stage to skip to the next average flight stage. This shall be used only when your flight stage is stuck, as flight stages are automatic.
