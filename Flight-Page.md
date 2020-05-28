@@ -11,15 +11,15 @@ Once these are installed, just run your simulator and the main program and you'r
 **Discord Presence will not display flight information without your simulator and a loaded flight plan.**
 
 To connect a flight plan manually:
-1. Make sure any active flight plans are unloaded (indicated by red text next to the callsign input box).
+1. Make sure any active flight plans are unloaded (when the *Load FP* button is visible).
 2. Empty all callsign input boxes.
-2. Fill in all input boxes in the rows **above** the *Load*, *Unload*, and *Reset Flight* buttons.
-3. Click *Load*.
+2. Fill in all input boxes in the rows **above** the *Load FP*/*Unload FP* and *Reset Flight* buttons.
+3. Click *Load FP*.
 
 To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 1. File (or pre-file) a flight plan on the VATSIM network.
 2. Enter your callsign into the callsign input box.
-3. Press enter (or click *Load*).
+3. Press enter (or click *Load FP*).
 
 ### Resetting the Flight Stage
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active.
