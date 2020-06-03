@@ -1,7 +1,10 @@
 Thank you for taking interest in FSTools!
 
-# Information
+# Home Page
 The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
+
+#Table of Contents
+#### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
 
 # Frequently Asked Questions
 #### Only [SimToolKitPro](https://simtoolkitpro.co.uk/) shows up in Discord!
