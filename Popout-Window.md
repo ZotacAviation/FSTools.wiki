@@ -4,7 +4,7 @@ The popout window displays information like your active flight plan callsign, de
 
 ### Opening and Closing the Popout Window
 ![](https://i.imgur.com/tiU6DxE.png)<br/>
-*Figure 1*
+*Figure 1*<br/>
 Click the *>* character (Figure 1) on the handle of the window. When closing the popout, the character becomes *<*.
 
 ### Upscaling Your Game and Keeping the Popout On-Screen
