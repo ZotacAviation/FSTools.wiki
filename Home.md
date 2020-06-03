@@ -4,6 +4,9 @@ Thank you for taking interest in FSTools!
 The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
 
 # Table of Contents
+### Other
+#### [Popout Window](https://github.com/ZotacAviation/FSTools/wiki/Popout-Window)
+### Pages
 #### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
 
 # Frequently Asked Questions
