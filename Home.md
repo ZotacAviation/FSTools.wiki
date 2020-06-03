@@ -19,8 +19,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 ###### Close the program and open it again. That fixes it most of the time.
 
 # Internal Script Logs
-###### The log file can be found within *Documents/FSTools/log.txt."
-More information on its workings can be found there.
+The log file can be found within *Documents/FSTools/log.txt*. More information on its workings can be found within that text file.
 
 # About FSTools
 [FSTools](http://fstoolsza.weebly.com/) is a **closed-source** program designed by ZotacAviation#9949 to compete with other programs like [SimToolKitPro](https://simtoolkitpro.co.uk/). Our first full release of the program was v1.0.0r9 on 25 May 2020. The development team consists of solely ZotacAviation#9949. If you are interested in developing for the community, you're out of luck here.
