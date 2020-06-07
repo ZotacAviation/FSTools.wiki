@@ -8,6 +8,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 #### [Popout Window](https://github.com/ZotacAviation/FSTools/wiki/Popout-Window)
 ### Pages
 #### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
+#### [Settings Page](https://github.com/ZotacAviation/FSTools/wiki/Settings-Page)
 
 # Frequently Asked Questions
 #### Only [SimToolKitPro](https://simtoolkitpro.co.uk/) shows up in Discord!
