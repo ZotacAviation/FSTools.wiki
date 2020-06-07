@@ -17,6 +17,8 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 ###### You must have a departure, arrival, and cruise altitude in your flight plan.
 #### I did that but it still won't go in!
 ###### Close the program and open it again. That fixes it most of the time.
+#### An error shows when installing FSTools.
+###### Uninstall FSTools before installing, or "updating" it.
 
 # Internal Script Logs
 The log file can be found within *Documents/FSTools/log.txt*. More information on its workings can be found within that text file.
