@@ -12,7 +12,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 
 # Frequently Asked Questions
 #### Only [SimToolKitPro](https://simtoolkitpro.co.uk/)/[projectFLY](https://projectfly.co.uk/) shows up in Discord!
-###### Start FSTools before STKP.
+###### Start FSTools before STKP/PFLY.
 #### My flight plan from VATSIM isn't loading!
 ###### Wait 10 to 20 seconds for VATSIM to update their data. Make sure you actually filed your flight plan.
 ###### You must have a departure, arrival, and cruise altitude in your flight plan.
