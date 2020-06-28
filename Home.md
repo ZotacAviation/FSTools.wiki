@@ -11,7 +11,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 #### [Settings Page](https://github.com/ZotacAviation/FSTools/wiki/Settings-Page)
 
 # Frequently Asked Questions
-#### Only [SimToolKitPro](https://simtoolkitpro.co.uk/) shows up in Discord!
+#### Only [SimToolKitPro](https://simtoolkitpro.co.uk/)/[projectFLY](https://projectfly.co.uk/) shows up in Discord!
 ###### Start FSTools before STKP.
 #### My flight plan from VATSIM isn't loading!
 ###### Wait 10 to 20 seconds for VATSIM to update their data. Make sure you actually filed your flight plan.
@@ -25,4 +25,4 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 The log file can be found within *Documents/FSTools/log.txt*. More information on its workings can be found within that text file.
 
 # About FSTools
-[FSTools](http://fstoolsza.weebly.com/) is a **closed-source** program designed by ZotacAviation#9949 to compete with other programs like [SimToolKitPro](https://simtoolkitpro.co.uk/). Our first full release of the program was v1.0.0r9 on 25 May 2020. The development team consists of solely ZotacAviation#9949. If you are interested in developing for the community, you're out of luck here.
+[FSTools](http://fstoolsza.weebly.com/) is a **closed-source** program designed by ZotacAviation#9949 to compete with other programs like [SimToolKitPro](https://simtoolkitpro.co.uk/) and [projectFLY](https://projectfly.co.uk/). Our first full release of the program was v1.0.0r9 on 25 May 2020. The development team consists of solely ZotacAviation#9949. If you are interested in developing for the community, you're out of luck here.
