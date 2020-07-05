@@ -1,4 +1,4 @@
 # Information
 ## SimBrief
-### Password
-Your password is uniquely encrypted and will not be stolen.
+### Username
+Used to fetch your SimBrief OFP.
