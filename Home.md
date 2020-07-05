@@ -16,8 +16,6 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 #### My flight plan from VATSIM isn't loading!
 ###### Wait 10 to 20 seconds for VATSIM to update their data. Make sure you actually filed your flight plan.
 ###### You must have a departure, arrival, and cruise altitude in your flight plan.
-#### I did that but it still won't go in!
-###### Close the program and open it again. That fixes it most of the time.
 #### An error shows when installing FSTools.
 ###### Uninstall FSTools before installing, or "updating" it. Restart your computer if it persists.
 
