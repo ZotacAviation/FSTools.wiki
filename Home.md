@@ -4,13 +4,13 @@ Thank you for taking interest in FSTools!
 The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
 
 # Table of Contents
-### Other
-#### [Popout Window](https://github.com/ZotacAviation/FSTools/wiki/Popout-Window)
 ### Pages
 #### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
 #### [Fleet Page](https://github.com/ZotacAviation/FSTools/wiki/Fleet-Page)
 #### [Aircraft Page](https://github.com/ZotacAviation/FSTools/wiki/Aircraft-Page)
 #### [Settings Page](https://github.com/ZotacAviation/FSTools/wiki/Settings-Page)
+### Other
+#### [Popout Window](https://github.com/ZotacAviation/FSTools/wiki/Popout-Window)
 
 # Frequently Asked Questions
 #### Only [SimToolKitPro](https://simtoolkitpro.co.uk/)/[projectFLY](https://projectfly.co.uk/) shows up in Discord!
