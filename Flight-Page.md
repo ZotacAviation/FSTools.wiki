@@ -31,7 +31,7 @@ Double click the green text displaying the active flight stage to skip to the ne
 ### Changeable Values
 A negative without a number can invert the default value.<br/>
 **Field Elev (Field Elevation):** 0 when empty **|** Double-click the unit to switch units<br/>
-**Baro (Barometer):** 29.92 when empty **|** Use a decimal for _inhg_ and hundreds for _hpa_<br/>
+**Baro (Barometer):** 29.92 when empty **|** <= 100 for _inhg_ and hundreds for _hpa_<br/>
 **Temp (Temperature):** 22.5°C when empty **|** Double-click the unit to switch units<br/>
 ### Pressure & Density Altitudes
 Requires field elevation, barometer, and temperature.
