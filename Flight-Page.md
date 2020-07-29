@@ -25,4 +25,12 @@ To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active, and existing landing rates will remain.
 
 ### Skipping the Active Flight Stage
-Double click the green text displaying the active flight stage to skip to the next average flight stage. This shall be used only when your flight stage is stuck, as flight stages are automatic.
+Double click the green text displaying the active flight stage to skip to the next average flight stage. This feature is also implemented in the [Popout Window]. This shall be used only when your flight stage is stuck, as flight stages are automatic.
+
+## Calculations
+### Changeable Values
+**Field Elev (Field Elevation):** 0 when empty **|** Double-click the unit to switch units<br/>
+**Baro (Barometer):** 29.92 when empty **|** Use a decimal for _inhg_ and hundreds for _hpa_<br/>
+**Temp (Temperature):** 72°F when empty **|** Double-click the unit to switch units<br/>
+### Pressure & Density Altitudes
+Requires field elevation, barometer, and temperature.
