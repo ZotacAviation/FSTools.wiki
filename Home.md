@@ -9,6 +9,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 ### Pages
 #### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
 #### [Fleet Page](https://github.com/ZotacAviation/FSTools/wiki/Fleet-Page)
+#### [Aircrafts Page](https://github.com/ZotacAviation/FSTools/wiki/Aircrafts-Page)
 #### [Settings Page](https://github.com/ZotacAviation/FSTools/wiki/Settings-Page)
 
 # Frequently Asked Questions
