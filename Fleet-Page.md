@@ -1,7 +1,7 @@
 # Information
 ## Fleet
 ### Adding an Airframe
-When adding an airframe, users are able to select several properties for that airframe. These properties are aircraft type, airline, and registration. To add custom aircraft types, see [Aircrafts Page]().
+When adding an airframe, users are able to select several properties for that airframe. These properties are aircraft type, airline, and registration. To add custom aircraft types, see [Aircraft Page](https://github.com/ZotacAviation/FSTools/wiki/Aircraft-Page/).
 
 ### Clearing a Fleet
-To remove all aircraft from a fleet, delete __
+To remove all aircraft from a fleet, delete _Documents/FSTools/fleet.txt_.
