@@ -1,4 +1,4 @@
-Thank you for taking interest in FSTools!
+If you cannot find a page, it will come in the next release.
 
 # Home Page
 The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
