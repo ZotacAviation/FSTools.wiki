@@ -6,6 +6,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 # NOTAMs
 #### v1.3.0
 - *If you have installed FSTools before, move _Documents/FSTools_ to _AppData/Roaming/FSTools_.<br/>
+
 *Applies for previous FSTools users<br/>
 
 # Table of Contents
