@@ -6,7 +6,7 @@ When adding an aircraft type, users are able to select several properties for th
 #### Errors
 - '{directory}' doesn't have enough information: Both (_acdata_ and _sbprofileid_) or (_icao_, _text_, or _value_) are missing.<br/>
 - '{directory}' already exists: _value_ already exists<br/>
-- '{directory}' contains values with invalid characters: _icao_, _text_, or _value_ must be a letter from A-Z, ".", or " ". Duplicate "."'s or " "'s are prohibited.<br/>
+- '{directory}' contains values with invalid characters: _icao_, _text_, or _value_ must be a letter from A-Z, ".", or " ". Duplicate "."'s or " "'s are prohibited. _text_ has more leaniency.<br/>
 
 ### Clearing All Custom Aircraft Types
 To remove all custom aircraft types from FSTools, delete _Documents/FSTools/aircraft.txt_.
