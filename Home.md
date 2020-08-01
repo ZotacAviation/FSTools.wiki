@@ -3,6 +3,10 @@ If you cannot find a page, it will come in the next release.
 # Home Page
 The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
 
+# NOTAMs
+#### v1.3.0
+- If you have installed FSTools before, move _Documents/FSTools_ to _AppData/Roaming/FSTools_.<br/>
+
 # Table of Contents
 ### Pages
 #### [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page)
