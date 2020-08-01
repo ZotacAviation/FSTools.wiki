@@ -21,7 +21,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 #### An error shows when installing FSTools.
 ###### Uninstall FSTools before installing, or "updating" it. Restart your computer if it persists.
 #### FSTools keeps crashing.
-###### Grab the [logs](https://github.com/ZotacAviation/FSTools/wiki#internal-script-logs) and [report the issue](https://github.com/ZotacAviation/FSTools/issues).
+###### Grab the [logs](https://github.com/ZotacAviation/FSTools/wiki#internal-script-logs) and [report the issue](https://github.com/ZotacAviation/FSTools/issues). Also, an invisible FSTools process may be running in the background when it gets stuck.
 
 # Internal Script Logs
 The log file can be found within *Documents/FSTools/log.txt*. More information on its workings can be found within that text file.
