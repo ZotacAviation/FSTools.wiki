@@ -3,5 +3,10 @@
 ### Adding an Aircraft Type
 When adding an aircraft type, users are able to select several properties for that type. This program uses the same format as [SimToolKitPro](https://simtoolkitpro.co.uk/) to import aircraft types (_.airframe_ files). To use these types in a fleet, see [FleetPage](https://github.com/ZotacAviation/FSTools/wiki/Fleet-Page/).
 
+#### Errors
+- '{directory}' doesn't have enough information: Both (_acdata _and _sbprofileid_) or (_icao_, _text_, or _value_) are missing.<br/>
+- '{directory}' already exists: _value_ already exists<br/>
+- '{directory}' contains values with invalid characters: _icao_, _text_, or _value_ must be a letter from A-Z, ".", or " ". Duplicate "."'s or " "'s are prohibited.<br/>
+
 ### Clearing All Custom Aircraft Types
 To remove all custom aircraft types from FSTools, delete _Documents/FSTools/aircraft.txt_.
