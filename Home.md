@@ -12,7 +12,7 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 ### Other
 #### [Popout Window](https://github.com/ZotacAviation/FSTools/wiki/Popout-Window)
 
-# Frequently Asked Questions
+# Quick Queries
 #### Only [SimToolKitPro](https://simtoolkitpro.co.uk/)/[projectFLY](https://projectfly.co.uk/) shows up in Discord!
 ###### Start FSTools before STKP/PFLY.
 #### My flight plan from VATSIM isn't loading!
