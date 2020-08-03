@@ -5,7 +5,9 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 
 # NOTAMs
 #### v1.3.0
-- *Move _Documents/FSTools_ to _AppData/Roaming/FSTools_.<br/>
+- *Delete _Documents/FSTools_. New data location is _AppData/Roaming/FSTools_.<br/>
+- *Settings not compatible. Will reset to defaults if transferred.<br/>
+
 
 *Applies for previous FSTools users<br/>
 
