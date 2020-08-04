@@ -6,6 +6,6 @@ When adding an airframe, users are able to select several properties for that ai
 ### Clearing a Fleet
 To remove all aircraft from a fleet, delete _AppData/Roaming/FSTools/fleet.txt_.
 
-###Importing Airframes
+### Importing Airframes
 **SimBrief: **Import _Documents/SimToolkitPro/myfleet_backup.db_
 **ProjectFLY: **Not supported yet.
