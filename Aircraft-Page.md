@@ -8,5 +8,8 @@ When adding an aircraft type, users are able to select several properties for th
 - '{directory}' already exists: _value_ already exists<br/>
 - '{directory}' contains values with invalid characters: _icao_, _text_, or _value_ must be a letter from A-Z, ".", or " ". Duplicate "."'s or " "'s are prohibited. _text_ has more leaniency.<br/>
 
+### Removing an Aircraft Type
+Hover over the entry. A red "X" button will show. Click it to remove that entry.
+
 ### Clearing All Custom Aircraft Types
-To remove all custom aircraft types from FSTools, delete _Documents/FSTools/aircraft.txt_.
+To remove all custom aircraft types from FSTools, delete _AppData/Roaming/FSTools/aircraft.txt_.
