@@ -32,6 +32,8 @@ The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Cent
 ###### Grab the [logs](https://github.com/ZotacAviation/FSTools/wiki#internal-script-logs) and [report the issue](https://github.com/ZotacAviation/FSTools/issues). An invisible FSTools process may be running in the background when it gets stuck.
 #### I added something by hand, not using the app, but there are bugs for some reason.
 ###### Adding entries not using the app will void error prevention. We do not endorse file editing unless stated otherwise within the [NOTAM](https://github.com/ZotacAviation/FSTools/wiki#notams) section.
+#### My flight stages are changing at incorrect times.
+###### Make sure your altimeter is set correctly when nearing fields. Stages update through your altitude, speed, and distance from your destination.
 
 # Internal Script Logs
 The log file can be found within *Documents/FSTools/log.txt*. More information on its workings can be found within that text file.
