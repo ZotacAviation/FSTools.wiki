@@ -9,7 +9,7 @@ When adding an aircraft type, users are able to select several properties for th
 - '{directory}' contains values with invalid characters: _icao_, _text_, or _value_ must be a letter from A-Z, ".", or " ". Duplicate "."'s or " "'s are prohibited. _text_ has more leaniency.<br/>
 
 ### Removing an Aircraft Type
-Hover over the entry. A red "X" button will show. Click it to remove that entry.
+Hover over the entry. Double click the red _X_. It is there to prevent you from accidentally deleting your entries.
 
 ### Clearing All Custom Aircraft Types
 To remove all custom aircraft types from FSTools, delete _AppData/Roaming/FSTools/aircraft.txt_.
