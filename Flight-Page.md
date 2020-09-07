@@ -3,7 +3,6 @@
 ### Connecting to the Simulator
 [--Install the following--](https://fstoolsza.weebly.com/downloads.html)<br/>
 FSTools.zip: Install by running *setup.exe*. Follow through the installation wizard.<br/>
-XP11.FSToolsConnector.lua: Place it in your [FlyWithLua](https://forums.x-plane.org/index.php?/files/file/38445-flywithlua-ng-next-generation-edition-for-x-plane-11-win-lin-mac/) scripts folder. [FlyWithLua](https://forums.x-plane.org/index.php?/files/file/38445-flywithlua-ng-next-generation-edition-for-x-plane-11-win-lin-mac/) is required.<br/>
 <br/>
 Once these are installed, just run your simulator and the main program and you're ready to roll.
 
