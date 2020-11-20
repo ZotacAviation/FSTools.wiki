@@ -9,7 +9,7 @@ v1.3.0r1 - Zibo 737-800 in X-Plane 11<br/>
 Clicking the middle of the page selector will bring you to the first page.
 
 # NOTAMs
-#### v1.3.0
+#### v1.2.x and Older
 - *Delete _Documents/FSTools_. New data location is _AppData/Roaming/FSTools_.<br/>
 - *Settings not compatible. Will reset to defaults if transferred.<br/>
 
