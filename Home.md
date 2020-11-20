@@ -1,7 +1,8 @@
 If you cannot find a page, it will come in the next release.
 
 # Home Page
-The image on the homepage of the main program in v1.0.0+ is of a Cessna 210 Centurion II in X-Plane 11.
+v1.3.0 - Cessna 210 Centurion II in X-Plane 11
+v1.3.0r1 - Zibo 737-800 in X-Plane 11
 
 # All Pages
 ### Page Selector
