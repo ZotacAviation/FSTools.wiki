@@ -1,8 +1,8 @@
 If you cannot find a page, it will come in the next release.
 
 # Home Page
-v1.3.0 - Cessna 210 Centurion II in X-Plane 11
-v1.3.0r1 - Zibo 737-800 in X-Plane 11
+v1.3.0 - Cessna 210 Centurion II in X-Plane 11<br/>
+v1.3.0r1 - Zibo 737-800 in X-Plane 11<br/>
 
 # All Pages
 ### Page Selector
