@@ -32,7 +32,7 @@ Clicking the middle of the page selector will bring you to the first page.
 ###### Wait 10 to 20 seconds for VATSIM to update their data. Make sure you actually filed your flight plan.
 ###### You must have a departure, arrival, and cruise altitude in your flight plan.
 #### An error shows when installing FSTools.
-###### Uninstall FSTools before installing, or "updating" it. Restart your computer if it persists.
+###### Uninstall FSTools (if you already have it installed) before running the installer. Restart your computer if it persists.
 #### FSTools keeps crashing.
 ###### Grab the [logs](https://github.com/ZotacAviation/FSTools/wiki#internal-script-logs) and [report the issue](https://github.com/ZotacAviation/FSTools/issues). An invisible FSTools process may be running in the background when it gets stuck.
 #### I added something by hand, not using the app, but there are bugs for some reason.
