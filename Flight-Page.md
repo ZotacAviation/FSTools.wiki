@@ -1,11 +1,5 @@
 # Information
 ## Discord Presence
-### Connecting to the Simulator
-[--Install the following--](https://fstoolsza.weebly.com/downloads.html)<br/>
-FSTools.zip: Install by running *setup.exe*. Follow through the installation wizard.<br/>
-<br/>
-Once these are installed, just run your simulator and the main program and you're ready to roll.
-
 ### Connecting a Flight Plan
 **Discord Presence will not display flight information without your simulator and a loaded flight plan.**
 
@@ -24,7 +18,10 @@ To connect a flight plan via [VATSIM](https://www.vatsim.net/):
 When one clicks the *Reset Flight* button, the flight stage and statuses will reset. Active flight plans will remain active, and existing landing rates will remain.
 
 ### Skipping the Active Flight Stage
-Double click the green text displaying the active flight stage to skip to the next average flight stage. This feature is also implemented in the [Popout Window]. This shall be used only when your flight stage is stuck, as flight stages are automatic.
+Double click the green text displaying the active flight stage to skip to the next flight stage. This feature is also implemented in the [Popout Window]. This shall be used only when your flight stage is stuck, as flight stages are automatic.
+
+### Revert to Previous Flight Stage
+Double click the "Stage:" text to skip to the next average flight stage. This feature is also implemented in the [Popout Window]. This shall be used only when your flight stage accidentally sends you to the next stage too early, as flight stages are automatic. Doing this will recheck the values and stay on the previous stage if an accident is found.
 
 ## Calculations
 ### Changeable Values
