@@ -10,6 +10,12 @@ Click the *>* character (Figure 1) on the handle of the window. When closing the
 ### Upscaling Your Simulator and Keeping the Popout On-Screen
 If your simulator still overlays the FSTools popout without fullscreen active, and you want to upscale your game's resolution for more frames, then you've come to the right place. Although you're not truly upscaling using the game, you will be upscaling using Windows.
 
+### Skipping the Active Flight Stage
+Double click the right side of your flight stage display to skip to the next flight stage. This feature is also implemented in the [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page). This shall be used only when your flight stage is stuck, as flight stages are automatic.
+
+### Revert to Previous Flight Stage
+Double click the left side of your flight stage display to skip to the next flight stage. This feature is also implemented in the [Flight Page](https://github.com/ZotacAviation/FSTools/wiki/Flight-Page). This shall be used only when your flight stage accidentally sends you to the next stage too early, as flight stages are automatic. Doing this will recheck the values and stay on the previous stage if an accident is found.
+
 Before you start your simulator:
 1. Open *Settings*.
 2. Click *System*.
